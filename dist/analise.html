@@ -1,0 +1,192 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#164e43"><title>Gold Miners em outras tecnologias · Exploradores</title><link rel="stylesheet" href="./style.css"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon.svg"></head><body class="document"><header class="site-header"><a class="brand" href="./"><span class="brand-mark">◆</span><span>Gold Miners<small>EXPLORADORES</small></span></a><nav><a href="./manual.html">Manual</a><a href="./analise.html">Análise</a><a class="button primary" href="./">Jogar →</a></nav></header><main><p class="eyebrow">LABORATÓRIO INDEPENDENTE · REVISÃO 30 NOV 2026</p><article><h1 id="gold-miners-em-outras-tecnologias">Gold Miners em outras tecnologias</h1>
+<p>É possível desenvolver o domínio Gold Miners em Python/MASPY, Prolog, Lisp ou JavaScript. A melhor escolha depende da pergunta: estudar raciocínio e organização de agentes, executar experimentos ou oferecer uma experiência educativa no navegador. Nenhuma troca de linguagem demonstra, por si só, maior eficiência, eficácia ou efetividade.</p>
+<p><strong>Recomendação:</strong> manter o trabalho acadêmico em JaCaMo e evoluir este laboratório independente em duas frentes: PWA em JavaScript, com possível adoção de TypeScript ao crescer, e uma futura implementação BDI em Python/MASPY. Prolog pode entrar depois como uma política lógica comparável. Esta primeira versão executa somente JavaScript.</p>
+<p>Análise preparada em <strong>10 de outubro de 2026</strong>. A faixa infantil sugerida é 8+ com mediação; sua adequação precisa ser avaliada com educadores e usuários.</p>
+<h2 id="o-que-pode-ser-reaproveitado-conceitualmente">O que pode ser reaproveitado conceitualmente</h2>
+<p>O problema envolve agentes que percebem parte de um ambiente, exploram, coletam recursos, transportam uma unidade de cada vez e coordenam entregas. Esse domínio não pertence a uma linguagem. O próprio MAPC 2006 propôs comparar abordagens de lógica computacional e conectar agentes a um ambiente externo. Isso favorece implementações independentes sob um contrato comum de observações e ações. <a href="https://multiagentcontest.org/2006/">Cenário e objetivos oficiais do MAPC</a>.</p>
+<p>Atualização de 30/11/2026: a base acadêmica JaCaMo já implementa duas equipes de quatro mineradores e integração Moise/NPL, com campanha publicada em 10/11. A descrição anterior desta análise, de outubro, antecedia essa implementação. O novo PWA é uma implementação educativa própria. Não é uma tradução automática do código, uma implementação completa do regulamento histórico ou um substituto da entrega da disciplina.</p>
+<h2 id="linguagem-e-plataforma-sao-coisas-diferentes">Linguagem e plataforma são coisas diferentes</h2>
+<p>JaCaMo é uma plataforma que integra Jason, CArtAgO e Moise: programação dos agentes, ambiente e organização. O código envolve AgentSpeak e Java, além das especificações de configuração e organização. MASPY é um framework em Python; Prolog e Common Lisp são linguagens. Comparar só os nomes esconde o trabalho que cada plataforma já entrega. <a href="https://jacamo-lang.github.io/">Projeto JaCaMo</a>.</p>
+<p>As avaliações de adequação na tabela são recomendações de arquitetura para este projeto, não resultados de um benchmark.</p>
+<table>
+<thead>
+<tr>
+  <th>Opção</th>
+  <th>Onde se encaixa</th>
+  <th>O que exige neste projeto</th>
+  <th>Minha avaliação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>JaCaMo</td>
+  <td>BDI, artefatos, papéis, missões e normas</td>
+  <td>Interface web e instrumentação específica; manter o recorte da disciplina</td>
+  <td>Referência forte para estudar organização de SMA</td>
+</tr>
+<tr>
+  <td>Python + MASPY</td>
+  <td>Agentes BDI e experimentos no ecossistema Python</td>
+  <td>Reconstruir ambiente, protocolo e organização equivalente; interface web separada</td>
+  <td>Primeira alternativa para uma segunda implementação de pesquisa</td>
+</tr>
+<tr>
+  <td>SWI-Prolog</td>
+  <td>Regras, inferência, restrições e explicação das decisões</td>
+  <td>Implementar ciclo de percepção/ação, memória, mensagens e coordenação</td>
+  <td>Excelente candidato a módulo de política lógica</td>
+</tr>
+<tr>
+  <td>Common Lisp + SBCL</td>
+  <td>Raciocínio simbólico, linguagens específicas de domínio e experimentação interativa</td>
+  <td>Construir as abstrações de agentes e a integração com o navegador</td>
+  <td>Interessante se a pergunta científica envolver arquitetura simbólica</td>
+</tr>
+<tr>
+  <td>JavaScript / TypeScript</td>
+  <td>Jogo, visualização, interação e distribuição como PWA</td>
+  <td>Programar explicitamente políticas, regras e indicadores</td>
+  <td>Melhor adequação operacional para esta primeira experiência web</td>
+</tr>
+<tr>
+  <td>Python + Mesa</td>
+  <td>Simulação baseada em agentes, coleta de dados e varredura de parâmetros</td>
+  <td>Modelar deliberadamente BDI/normas, se necessários; não vêm de uma equivalência com JaCaMo</td>
+  <td>Alternativa para estudar comportamento coletivo e escalabilidade de simulações</td>
+</tr>
+</tbody>
+</table>
+<h3 id="maspy">MASPY</h3>
+<p>O MASPY relevante é o projeto <strong>laca-is/MASPY</strong>, distribuído como <strong>maspy-ml</strong>. Seu modelo inclui crenças, objetivos, planos e comunicação. A documentação consultada exige Python 3.12+ e registra possíveis mudanças de API, ausência de execução distribuída e desempenho ainda não medido. Esses limites impedem afirmar que seria mais rápido que JaCaMo. O interesse aqui é a proximidade com Python e a exploração de agentes BDI. <a href="https://github.com/laca-is/MASPY">Repositório oficial</a>.</p>
+<h3 id="prolog-e-lisp">Prolog e Lisp</h3>
+<p>Prolog permitiria expressar, por exemplo, que um agente com carga deve voltar à base ou que uma missão só pode terminar após uma entrega confirmada. Essas regras não implementam sozinhas um SMA completo. O SWI-Prolog possui uma versão WebAssembly que executa no navegador; um futuro módulo lógico poderia, portanto, participar do PWA, sujeito a testes de tamanho, inicialização e compatibilidade. <a href="https://www.swi-prolog.org/pldoc/man?section=wasm-version">Documentação oficial de SWI-Prolog no navegador</a>.</p>
+<p>Common Lisp pode implementar todo o sistema. O SBCL oferece compilação nativa, ambiente interativo, depurador e profiler. Isso o torna um candidato técnico viável, mas não prova superioridade neste jogo. A interface web e as abstrações de coordenação demandariam trabalho específico. <a href="https://sbcl.org/index.html">SBCL</a>.</p>
+<h3 id="mesa-e-o-caminho-web">Mesa e o caminho web</h3>
+<p>Mesa separa modelagem, análise e visualização e oferece recursos para coletar dados e executar experimentos. Isso favorece estudos de populações de agentes, sem significar que o modelo BDI ou a organização Moise sejam reproduzidos automaticamente. <a href="https://mesa.readthedocs.io/stable/overview.html">Visão geral oficial do Mesa</a>.</p>
+<p>O PWA atual usa JavaScript, HTML e CSS sem dependências de execução externas. A decisão reduz o preparo necessário para jogar e permite cache offline. TypeScript seria uma evolução para manter contratos de dados em uma base maior; seus tipos não garantem que a simulação ficará mais rápida.</p>
+<h2 id="eficiencia-eficacia-e-efetividade">Eficiência, eficácia e efetividade</h2>
+<table>
+<thead>
+<tr>
+  <th>Dimensão</th>
+  <th>Pergunta operacional</th>
+  <th>Medidas adequadas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Eficiência computacional</td>
+  <td>Quanto custa executar a mesma tarefa?</td>
+  <td>Tempo de decisão mediano e p95, CPU, pico de memória, mensagens e custo de hospedagem</td>
+</tr>
+<tr>
+  <td>Eficiência da estratégia</td>
+  <td>Quanto resultado obtenho por recurso empregado?</td>
+  <td>Entregas por 100 ações, deslocamentos e comunicação por entrega</td>
+</tr>
+<tr>
+  <td>Eficácia</td>
+  <td>A meta definida foi atingida?</td>
+  <td>Ouro entregue / disponível, pontuação, vitórias e conclusão dentro do limite</td>
+</tr>
+<tr>
+  <td>Efetividade no domínio simulado</td>
+  <td>O resultado se sustenta em condições relevantes?</td>
+  <td>Variação entre mapas, falhas, congestionamento e recuperação de missões</td>
+</tr>
+<tr>
+  <td>Efetividade educativa</td>
+  <td>A pessoa aprendeu e transfere o conhecimento?</td>
+  <td>Explicação antes/depois, novas tarefas de transferência, retenção e usabilidade</td>
+</tr>
+</tbody>
+</table>
+<p>O protótipo mede entregas, ações, bloqueios, cobertura e boletins. Não mede CPU comparativa entre linguagens, aprendizagem humana ou impacto real. Uma vitória em uma partida não basta para responder essas outras perguntas.</p>
+<h3 id="como-comparar-tecnologias-com-justica">Como comparar tecnologias com justiça</h3>
+<ol>
+<li>Publicar uma especificação única das regras. Exportar mapas e recursos como arquivos JSON idênticos: a mesma semente em geradores diferentes pode produzir mapas diferentes.</li>
+<li>Fixar percepções, ações válidas, resolução de conflitos, comunicação, capacidade, orçamento e condições de término. Nenhuma política recebe o mapa global.</li>
+<li>Primeiro portar <strong>a mesma política</strong> para isolar a implementação. Depois comparar políticas diferentes em um experimento separado. Não comparar o tutorial JaCaMo e este PWA como se suas regras fossem iguais.</li>
+<li>Usar uma coleção variada de mapas, repetir execuções e trocar os lados. Um conjunto inicial de 30 ou mais mapas pode orientar um piloto; o tamanho definitivo depende da variabilidade e da precisão desejada.</li>
+<li>Medir no mesmo hardware, registrar versões, aquecimento da JVM/JIT, concorrência, GUI e custo do transporte dos dados. Medir separadamente decisão e execução completa.</li>
+<li>Reportar diferenças pareadas, dispersão, intervalos de confiança e falhas, além da média. Preservar configurações e registros completos.</li>
+</ol>
+<p>A comparação integrada ao PWA roda apenas três mapas com lados trocados, seis partidas ao todo. É uma exploração didática, não uma campanha científica nem um teste de linguagens.</p>
+<h2 id="dois-niveis-com-objetivos-distintos">Dois níveis com objetivos distintos</h2>
+<p><strong>Exploradores:</strong> três robôs, uma equipe, missão inicial de cinco cristais, escolhas de prioridade, cooperação liga/desliga e explicações de percepção, objetivo e plano. A pessoa dirige a missão e observa decisões autônomas. O manual propõe prever, executar e explicar.</p>
+<p><strong>Laboratório:</strong> duas equipes de três agentes, estratégias independente/cooperativa, raio de visão configurável, falhas por ação, sementes, comparação com troca de lados e exportação JSON. As explicações relacionam memória, objetivos e planos aos conceitos BDI; o motor é uma máquina de regras didática, não um interpretador AgentSpeak nem uma implementação completa da semântica BDI.</p>
+<p>“Superinteligência” pode aparecer numa discussão sobre limites e futuros da IA. Os robôs deste jogo não possuem inteligência geral, consciência, um LLM ou aprendizado automático. A introdução conceitual correta é <strong>agentes inteligentes e sistemas multiagentes</strong>.</p>
+<h2 id="arquitetura-e-separacao">Arquitetura e separação</h2>
+<pre><code class="language-text">Interface e manual no navegador
+          |
+          v
+Motor educativo de regras e passos ----&gt; registros e métricas
+          |
+          v
+Observação local + memória -&gt; política -&gt; ação
+
+Futuro: adaptadores para MASPY, Prolog ou Lisp
+        sob o mesmo contrato e os mesmos cenários
+</code></pre>
+<p>O código novo está em uma pasta e repositório independentes. Não importa classes, planos AgentSpeak, artefatos ou configurações do trabalho JaCaMo. A relação é conceitual: o domínio de mineração e as perguntas de pesquisa.</p>
+<p>No futuro, um serviço separado poderia receber observações e devolver ações de agentes MASPY. Isso acrescentaria servidor, transporte, gestão de versões e um modo online. O modo offline continuaria com políticas embarcadas. Prolog/WASM é uma alternativa a investigar para execução lógica local. Nenhum desses adaptadores está implementado nesta versão.</p>
+<h2 id="melhorias-que-valem-investigar">Melhorias que valem investigar</h2>
+<table>
+<thead>
+<tr>
+  <th>Etapa</th>
+  <th>Melhoria proposta</th>
+  <th>Evidência para decidir continuidade</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Próxima</td>
+  <td>Avaliar o jogo e o manual com adultos mediadores e ajustar a faixa etária</td>
+  <td>Clareza das tarefas e compreensão de percepção parcial</td>
+</tr>
+<tr>
+  <td>Próxima</td>
+  <td>Porta MASPY da mesma política, com cenários JSON e contrato de ações</td>
+  <td>Equivalência de trajetórias e comparação de recursos consumidos</td>
+</tr>
+<tr>
+  <td>Seguinte</td>
+  <td>Estratégia de alocação por custo de rota, depois Contract Net</td>
+  <td>Ganho nas entregas versus custo de comunicação</td>
+</tr>
+<tr>
+  <td>Seguinte</td>
+  <td>Missões com prazo, reatribuição e entrega confirmada pelo ambiente</td>
+  <td>Recuperação sem duplicação ou perda de recursos</td>
+</tr>
+<tr>
+  <td>Seguinte</td>
+  <td>Repetição visual de partidas e edição de regras por blocos</td>
+  <td>Capacidade de prever e explicar novas situações</td>
+</tr>
+<tr>
+  <td>Pesquisa</td>
+  <td>Prolog para restrições, explicações e checagem de planos</td>
+  <td>Qualidade das decisões e sobrecarga medida</td>
+</tr>
+<tr>
+  <td>Pesquisa</td>
+  <td>Limite de comunicação, custo de energia e recursos de valores distintos</td>
+  <td>Robustez em cenários variados com regras comuns</td>
+</tr>
+<tr>
+  <td>Posterior</td>
+  <td>Aprendizado por reforço ou um tutor com LLM</td>
+  <td>Ganho mensurável sobre regras simples, custo e previsibilidade</td>
+</tr>
+</tbody>
+</table>
+<p>Uma pergunta promissora é: <strong>“Quando compartilhar informações e redistribuir tarefas melhora a coleta sob visão parcial e falhas?”</strong> Para a vertente educativa: <strong>“Mostrar o que cada agente sabe melhora a compreensão de autonomia e cooperação?”</strong> São propostas de investigação; originalidade científica e efeitos ainda precisam ser avaliados.</p>
+<h2 id="instalacao-e-publicacao">Instalação e publicação</h2>
+<p>O aplicativo inclui manifesto, ícones e service worker. A instalação depende do navegador e de HTTPS ou localhost; o cache só funciona depois do primeiro carregamento completo. O manual e o roteiro de demonstração também integram o pacote offline. A edição 0.2 foi preparada para acesso público com links diretos para cada nível, autorizado pelo responsável pelo projeto. <a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable">Requisitos de instalação</a> e <a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Offline_and_background_operation">funcionamento offline</a>.</p>
+<p>Navegadores podem remover caches. O suporte à instalação varia, especialmente em navegadores integrados a equipamentos. Testar um aparelho não comprova todos os cenários de instalação ou a adequação pedagógica. O material continua independente da entrega acadêmica em JaCaMo; sua eventual inclusão como adendo depende de avaliação com o professor.</p>
+<p><a href="./index.html">Voltar ao jogo</a> · <a href="./manual.html">Ler o manual</a></p>
+<h2 id="atualizacao-apos-a-aula-de-agentes-sensiveis-a-normas">Atualização após a aula de agentes sensíveis a normas</h2>
+<p>O <a href="https://github.com/MASS-Marco/gold-miners-exploradores/blob/main/docs/normas-e-aprendizado.md">plano de evolução</a> distingue monitoramento, antecipação e aprendizado. O motor publicado continua sem antecipação normativa e sem treinamento. A revisão documental não altera as trajetórias do motor 0.2.1.</p>
+</article></main><footer><span>Gold Miners · Exploradores · v0.2.1</span><a href="./">Voltar ao jogo</a></footer></body></html>

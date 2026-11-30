@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#164e43"><title>Roteiro de demonstração e discussão · Exploradores</title><link rel="stylesheet" href="./style.css"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon.svg"></head><body class="document"><header class="site-header"><a class="brand" href="./"><span class="brand-mark">◆</span><span>Gold Miners<small>EXPLORADORES</small></span></a><nav><a href="./manual.html">Manual</a><a href="./analise.html">Análise</a><a class="button primary" href="./">Jogar →</a></nav></header><main><p class="eyebrow">LABORATÓRIO INDEPENDENTE · REVISÃO 30 NOV 2026</p><article><h1 id="roteiro-de-demonstracao-e-discussao">Roteiro de demonstração e discussão</h1>
+<p>Este laboratório educativo explora percepção parcial, decisões e cooperação no domínio Gold Miners. Foi desenvolvido em JavaScript como um complemento independente. O projeto acadêmico em JaCaMo permanece separado; qualquer uso deste material como curiosidade ou adendo será avaliado com o professor.</p>
+<p><a href="./?nivel=laboratorio">Abrir Laboratório</a> · <a href="./?nivel=exploradores">Abrir Exploradores</a> · <a href="./manual.html">Manual</a> · <a href="./analise.html">Análise de tecnologias</a></p>
+<h2 id="uma-demonstracao-de-cinco-minutos">Uma demonstração de cinco minutos</h2>
+<table>
+<thead>
+<tr>
+  <th>Tempo sugerido</th>
+  <th>Ação</th>
+  <th>Questão para observar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Primeiro minuto</td>
+  <td>Abrir Laboratório e avançar alguns passos</td>
+  <td>Que informação cada agente pode usar?</td>
+</tr>
+<tr>
+  <td>Segundo minuto</td>
+  <td>Selecionar um agente e abrir sua memória</td>
+  <td>Por que ver o mapa completo como observador não torna o agente onisciente?</td>
+</tr>
+<tr>
+  <td>Terceiro minuto</td>
+  <td>Comparar estratégia independente e cooperativa</td>
+  <td>Compartilhar informações e reservar alvos reduz trabalho repetido?</td>
+</tr>
+<tr>
+  <td>Quarto minuto</td>
+  <td>Aplicar falhas de 10% e iniciar uma nova partida</td>
+  <td>Como uma ação malsucedida altera a execução e a entrega?</td>
+</tr>
+<tr>
+  <td>Quinto minuto</td>
+  <td>Executar a comparação com lados trocados e exportar uma partida</td>
+  <td>O que estes dados permitem concluir e o que ainda precisa de um experimento maior?</td>
+</tr>
+</tbody>
+</table>
+<p>Para uma sessão nova, use Reiniciar. Os links preservam a última partida daquele nível no próprio navegador. Campos avançados só entram em vigor ao pressionar <strong>Aplicar e reiniciar</strong>. O botão <strong>Comparar estratégias</strong> usa a configuração aplicada e executa cooperativa versus independente em seis partidas.</p>
+<h2 id="o-que-ja-pode-ser-demonstrado">O que já pode ser demonstrado</h2>
+<ul>
+<li>Agentes com memória limitada ao que perceberam ou receberam da própria equipe.</li>
+<li>Escolha de ações por regras e busca de caminhos no mapa conhecido.</li>
+<li>Cooperação por compartilhamento e reserva de alvos por passo.</li>
+<li>Resolução simultânea de movimentos, capacidade unitária e conservação dos recursos.</li>
+<li>Partidas reproduzíveis por configuração, semente e versão do simulador.</li>
+<li>Indicadores, rastros exportáveis e funcionamento offline após o cache inicial.</li>
+<li>Dois níveis de apresentação e uma trilha introdutória de atividades.</li>
+</ul>
+<p>O painel usa memória, objetivo e plano como introdução aos conceitos BDI. O motor não é um interpretador AgentSpeak e não reproduz toda a semântica BDI ou Moise.</p>
+<h2 id="perguntas-para-o-professor-e-os-colegas">Perguntas para o professor e os colegas</h2>
+<ol>
+<li>A explicação das decisões está conceitualmente adequada para introduzir autonomia e percepção parcial?</li>
+<li>Que simplificações de ambiente mais afetam a comparação entre estratégias?</li>
+<li>Que mecanismo de coordenação valeria comparar com a reserva simples: alocação por custo de rota, Contract Net ou outro?</li>
+<li>Qual seria o menor experimento justo para uma implementação equivalente em MASPY?</li>
+<li>Que papel uma organização explícita teria quando surgem falhas, prazos e redistribuição de missões?</li>
+<li>Este material teria utilidade como demonstração complementar ao projeto da disciplina? Em caso positivo, com qual recorte?</li>
+</ol>
+<p>Essas perguntas propõem uma conversa. Não pressupõem aprovação do material pelo professor nem contribuição científica inédita.</p>
+<h2 id="como-interpretar-os-resultados">Como interpretar os resultados</h2>
+<p><strong>Eficiência de ações:</strong> entregas por cem ações tentadas. <strong>Eficácia:</strong> proporção de cristais efetivamente entregues. A pontuação é por equipe, enquanto o indicador global de eficácia reúne todas as entregas.</p>
+<p>Os seis jogos da comparação são uma exploração didática com três mapas e troca de lados. Não estabelecem superioridade geral de uma estratégia e não comparam linguagens. Tempo de CPU, memória, escalabilidade e aprendizagem humana exigem avaliações específicas.</p>
+<h2 id="extensoes-em-estudo">Extensões em estudo</h2>
+<p>Uma próxima implementação de pesquisa pode usar MASPY para executar uma política equivalente, sob o mesmo contrato de percepções e ações. Prolog poderia contribuir com regras e restrições. Para investigar recuperação, seria possível acrescentar missões com prazo e confirmação explícita de entrega pelo ambiente.</p>
+<p>Essas extensões ainda não estão implementadas. O código acadêmico JaCaMo não é importado ou modificado pelo PWA.</p>
+<h2 id="para-compartilhar-com-uma-crianca">Para compartilhar com uma criança</h2>
+<p>Use <a href="./?nivel=exploradores">Exploradores</a>, preferencialmente com mediação de um adulto. Comece pela trilha de três descobertas. Peça que a criança preveja uma ação e depois explique o resultado com suas palavras. A resposta certa de uma pergunta isolada ou uma trilha concluída não comprovam aprendizagem.</p>
+<p>O jogo não exige cadastro, não oferece chat nem recolhe nomes ou idades. A adequação da faixa sugerida e a efetividade educativa ainda precisam de avaliação com pessoas.</p>
+</article></main><footer><span>Gold Miners · Exploradores · v0.2.1</span><a href="./">Voltar ao jogo</a></footer></body></html>

@@ -1,0 +1,112 @@
+{
+  "version": "0.2.1",
+  "config": {
+    "mode": "advanced",
+    "seed": "pesquisa-2026",
+    "radius": 2,
+    "failure": 0.1,
+    "focus": "balanced"
+  },
+  "scope": "Exploração didática de três mapas com troca de lados. Não integra a campanha JaCaMo.",
+  "rows": [
+    {
+      "seed": "pesquisa-2026",
+      "cooperative": 28,
+      "solo": 28
+    },
+    {
+      "seed": "pesquisa-2026:1",
+      "cooperative": 27,
+      "solo": 28
+    },
+    {
+      "seed": "pesquisa-2026:2",
+      "cooperative": 30,
+      "solo": 26
+    }
+  ],
+  "matches": [
+    {
+      "seed": "pesquisa-2026",
+      "strategies": [
+        "cooperative",
+        "solo"
+      ],
+      "ticks": 78,
+      "scores": [
+        14,
+        14
+      ],
+      "endReason": "collected"
+    },
+    {
+      "seed": "pesquisa-2026",
+      "strategies": [
+        "solo",
+        "cooperative"
+      ],
+      "ticks": 80,
+      "scores": [
+        14,
+        14
+      ],
+      "endReason": "collected"
+    },
+    {
+      "seed": "pesquisa-2026:1",
+      "strategies": [
+        "cooperative",
+        "solo"
+      ],
+      "ticks": 360,
+      "scores": [
+        13,
+        14
+      ],
+      "endReason": "limit"
+    },
+    {
+      "seed": "pesquisa-2026:1",
+      "strategies": [
+        "solo",
+        "cooperative"
+      ],
+      "ticks": 116,
+      "scores": [
+        14,
+        14
+      ],
+      "endReason": "collected"
+    },
+    {
+      "seed": "pesquisa-2026:2",
+      "strategies": [
+        "cooperative",
+        "solo"
+      ],
+      "ticks": 110,
+      "scores": [
+        14,
+        14
+      ],
+      "endReason": "collected"
+    },
+    {
+      "seed": "pesquisa-2026:2",
+      "strategies": [
+        "solo",
+        "cooperative"
+      ],
+      "ticks": 105,
+      "scores": [
+        12,
+        16
+      ],
+      "endReason": "collected"
+    }
+  ],
+  "totals": {
+    "cooperative": 85,
+    "solo": 82
+  }
+}

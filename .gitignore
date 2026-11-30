@@ -1,0 +1,7 @@
+node_modules/
+.openai/
+qa/screenshots/
+qa/browser-results.json
+resultados/
+__pycache__/
+*.log
