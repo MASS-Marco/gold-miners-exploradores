@@ -63,7 +63,7 @@ O cache possui versão em `dist/sw.js`. Ao publicar alterações nos arquivos, i
 
 Trata-se de um simulador educativo inspirado no domínio MAPC, com regras próprias documentadas no manual. Não é um porte integral do MAPC 2006, interpretador BDI completo ou comparação de desempenho de linguagens. Não há LLM, treinamento, backend de agentes ou código MASPY/Prolog/Lisp nesta versão.
 
-A próxima implementação de pesquisa recomendada é Python/MASPY, com a mesma política e cenários exportados sob um contrato comum. O acesso público foi autorizado para compartilhar conhecimento com crianças, professor e colegas. A validação pedagógica e a compatibilidade com outros aparelhos continuam sendo etapas próprias; consultar o registro de verificação para o alcance dos testes realizados.
+A continuidade prioriza estimar a viabilidade de uma tarefa antes de assumi-la e comparar essa antecipação com as regras atuais. Aprendizado e adaptadores para outras plataformas são etapas posteriores, sob um contrato comum de percepções, ações e cenários. O [plano de evolução](docs/normas-e-aprendizado.md) detalha as perguntas e os critérios de avaliação. A proposta educativa também precisa ser avaliada com participantes.
 
 Código e elementos gráficos preparados especificamente para este laboratório, sem copiar os agentes ou artefatos do repositório JaCaMo. Referências técnicas estão na análise; origem conceitual: [MAPC 2006](https://multiagentcontest.org/2006/).
 
@@ -83,4 +83,4 @@ O comando usa o mesmo motor e a mesma composição de sementes do comparador da 
 
 ## Autoria e reutilização
 
-Aplicativo idealizado e preparado por Marco Aurélio Santos de Souza, com apoio de IA na implementação e documentação. O projeto acadêmico relacionado é de Marco, Gustavo Cézar Gurgel Threiss e Vilson Moro. Os créditos de um projeto não são transferidos automaticamente ao outro. Consulte [NOTICE](NOTICE.md) e [LICENSE](LICENSE). Ainda não foi definida uma licença adicional de reutilização para este aplicativo.
+Projeto educativo de Marco Aurélio Santos de Souza. O trabalho acadêmico relacionado reúne Marco, Gustavo Cézar Gurgel Threiss e Vilson Moro. A origem dos componentes e as condições de uso estão em [NOTICE](NOTICE.md) e [LICENSE](LICENSE).
